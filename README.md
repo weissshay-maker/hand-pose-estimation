@@ -19,6 +19,10 @@ The script uses image size 640 and a confidence threshold of 0.25.
 
 [View the 8-second pretrained baseline recording](runs/pose/predict/failed_attempt.mp4)
 
+### Why the baseline failed
+
+The goal was to detect 21 hand keypoints. At 0:04 in `failed_attempt.mp4`, the model marked the wrist but missed the finger joints and fingertips, even though all five fingers were visible. The pretrained model predicts 17 body keypoints, which include the wrists but no finger landmarks.
+
 ## Baseline data
 
 The 50-epoch baseline uses the original `hand-keypoints.yaml` split, image
