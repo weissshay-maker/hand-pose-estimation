@@ -17,4 +17,4 @@ The model weights download on first use. Show your hand in the webcam preview,
 then press Space to record 8 seconds. Press Q to cancel. The video has no audio.
 The script uses image size 640 and a confidence threshold of 0.25.
 
-The recording is saved to `runs/pose/predict/failed_attempt.mp4`.
+[View the 8-second pretrained baseline recording](runs/pose/predict/failed_attempt.mp4)
