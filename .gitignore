@@ -1,0 +1,26 @@
+# Local credentials and environments
+.env
+.env.*
+.venv/
+*.pem
+*.key
+.netrc
+wandb/
+
+# Local data and training outputs
+datasets/
+*.cache
+*.pt
+runs/*
+!runs/pose/
+runs/pose/*
+!runs/pose/predict/
+runs/pose/predict/*
+!runs/pose/predict/failed_attempt.mp4
+!runs/pose/predict/successful_attempt.mp4
+
+# Notebook and system files
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store

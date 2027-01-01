@@ -1,0 +1,20 @@
+[project]
+name = "hand-keypoints"
+version = "0.1.0"
+description = "Train YOLO26 on the 21-point hand-keypoints dataset (TCDS26 homework)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "ultralytics>=8.4.78",
+    "wandb>=0.16.0",
+    "python-dotenv>=1.0.0",
+    "opencv-python>=4.8.0",
+]
+
+[dependency-groups]
+dev = ["ipykernel"]
+
+[tool.uv]
+package = false
